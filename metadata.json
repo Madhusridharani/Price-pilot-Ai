@@ -1,0 +1,6 @@
+{
+  "name": "PricePilot AI",
+  "description": "Dynamic pricing intelligence dashboard featuring AI-powered price optimization, demand forecasting, competitor tracking, price war simulations, and an interactive pricing Copilot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
